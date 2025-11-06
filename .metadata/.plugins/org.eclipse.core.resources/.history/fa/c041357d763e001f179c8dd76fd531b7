@@ -1,0 +1,28 @@
+package ref;
+
+public class Pgmstring {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		String a="Hi";
+		String b="Hello";
+		String c="How are you?";
+		String d="Hi";
+		
+		//concatenate
+		
+		System.out.println(1+1+a+b+1+1);
+		System.out.println(a.concat(c));
+		
+		//comparison
+		System.out.println(a.equals(c));
+		System.out.println(a.equals(d));
+		System.out.println(a.equalsIgnoreCase(d));
+		System.out.println(a==d);
+		
+		//
+		
+	}
+
+}

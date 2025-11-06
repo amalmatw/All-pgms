@@ -1,0 +1,15 @@
+package ref;
+
+public class Pgmoops {
+
+	int a;
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		Pgmoops p=new Pgmoops();
+		p.a=10;
+		System.out.println(a);
+
+	}
+
+}

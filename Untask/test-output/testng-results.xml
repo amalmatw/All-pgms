@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2023-07-27T17:37:24 IST" name="Default suite" finished-at="2023-07-27T17:37:32 IST" duration-ms="8428">
+    <groups>
+    </groups>
+    <test started-at="2023-07-27T17:37:24 IST" name="Default test" finished-at="2023-07-27T17:37:32 IST" duration-ms="8428">
+      <class name="testclass.Execution">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testclass.Execution@1972e513]" started-at="2023-07-27T17:37:24 IST" name="setup" finished-at="2023-07-27T17:37:29 IST" duration-ms="5099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="urlload()[pri:0, instance:testclass.Execution@1972e513]" started-at="2023-07-27T17:37:29 IST" name="urlload" finished-at="2023-07-27T17:37:30 IST" duration-ms="893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- urlload -->
+        <test-method signature="Ehome()[pri:3, instance:testclass.Execution@1972e513]" started-at="2023-07-27T17:37:30 IST" name="Ehome" finished-at="2023-07-27T17:37:32 IST" duration-ms="2387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Ehome -->
+      </class> <!-- testclass.Execution -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

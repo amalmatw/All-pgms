@@ -1,0 +1,16 @@
+package pckg;
+
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Browsropen {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		System.setProperty("webdriver.chrome.driver", "C:\\automation\\eclipse\\Chromedriver 133\\chromedriver-win32\\chromedriver-win32\\chromedriver.exe");
+		ChromeDriver d=new ChromeDriver();
+		d.get("https://www.google.com");
+
+	}
+
+}

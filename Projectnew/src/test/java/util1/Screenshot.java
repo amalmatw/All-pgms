@@ -1,0 +1,21 @@
+package util1;
+
+import java.io.File;
+import java.io.IOException;
+
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.io.FileHandler;
+
+public class Screenshot {
+	
+	public static String details(String name, WebDriver d ) throws Exception
+	{
+		File src=((TakesScreenshot)d).getScreenshotAs(OutputType.FILE);
+		String destination="./Screenshot/"+name+".png";
+		FileHandler.copy(src, new File(destination));
+		return destination;
+	}
+
+}

@@ -1,0 +1,10 @@
+package abcd;
+
+public class Varbles {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

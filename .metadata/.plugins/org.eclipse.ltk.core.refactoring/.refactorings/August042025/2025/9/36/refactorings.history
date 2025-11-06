@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Hover.java&apos; to &apos;August042025/src/psg&apos;&#x0D;&#x0A;- Original project: &apos;August042025&apos;&#x0D;&#x0A;- Destination element: &apos;August042025/src/psg&apos;&#x0D;&#x0A;- Original element: &apos;psg.Hover.java&apos;" description="Copy compilation unit" destination="/src&lt;psg" element1="/src&lt;psg{Hover.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1756826301249" units="1" version="1.0"/>
+</session>

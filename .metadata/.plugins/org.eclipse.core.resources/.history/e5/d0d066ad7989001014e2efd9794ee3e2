@@ -1,0 +1,39 @@
+package test;
+
+import org.apache.poi.xssf.usermodel.XSSFCell;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Test;
+
+import base.Baseclass;
+import page.Loginpage;
+import util.Excelhandler;
+
+public class Logintest extends Baseclass {
+	
+	@BeforeMethod
+	public void url()
+	{
+		d.get("https://staging.danti.search.techfriar.xyz/login");
+		d.manage().window().maximize();
+	}
+	
+	@Test
+	public void logint()
+	{
+		et=er.
+	Loginpage lp=new Loginpage(d);	
+	String path="C:\\Users\\Techfriar\\OneDrive\\Desktop\\New folder\\searchlogin.xlsx";
+	String sheet="Sheet1";
+	int counter=Excelhandler.counter(path,sheet);
+	
+	for(int i=1;i<=counter;i++)
+	{
+		String user=Excelhandler.details(path,sheet,i,0);
+		String pass=Excelhandler.details()path,sheet,i,1);
+		
+		lp.credentails(user,pass);
+	}
+	
+	}
+
+}

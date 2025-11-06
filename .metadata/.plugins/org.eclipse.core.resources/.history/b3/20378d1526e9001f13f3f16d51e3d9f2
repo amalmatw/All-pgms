@@ -1,0 +1,13 @@
+package pckg;
+
+public class Browsropen {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		System.setProperty("webdriver.chrome.driver", "C:\\automation\\eclipse\\Chromedriver126\\chromedriver-win32\\chromedriver-win32\\chromedriver.exe");
+		
+
+	}
+
+}

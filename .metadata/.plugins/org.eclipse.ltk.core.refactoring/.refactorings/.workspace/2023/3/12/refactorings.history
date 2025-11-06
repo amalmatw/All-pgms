@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;Webdriver project&apos;" deleteContents="false" description="Delete resource &apos;Webdriver project&apos;" element1="/Webdriver project" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1679390845176"/>
+</session>

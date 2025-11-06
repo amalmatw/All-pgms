@@ -1,0 +1,75 @@
+package sp12;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Test;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class Datepick {
+	
+	WebDriver d;
+	
+	@BeforeTest
+	public void setup()
+	{
+		WebDriverManager.chromedriver().setup();
+		ChromeOptions c=new ChromeOptions();
+		c.addArguments("--remote-allow-origins=*");
+		d=new ChromeDriver(c);
+	}
+	
+	@BeforeMethod
+	public void url()
+	{
+		d.get("https://www.expedia.co.in/");
+		d.manage().window().maximize();
+	}
+	
+	@Test
+	public void test1()
+	{
+		d.findElement(By.xpath("//div[@class='uitk-spacing uitk-spacing-margin-blockstart-']/div/div[2]")).click();
+		
+		
+		String expmn="October 2026";
+		
+		while(true)
+		{
+			WebElement my=d.findElement(By.xpath("//div[@class='uitk-month uitk-month-double uitk-month-double-left']/span"));
+			String actmn=my.getText();
+			
+			if(actmn.equals(expmn))
+			{
+				List<WebElement> dt=d.findElements(By.xpath("//div[@class='uitk-calendar uitk-calendar-day-selection-circle uitk-no-gridlines']/div[1]/table/tbody/tr/td"));
+				
+				for(WebElement dd:dt)
+				{
+					String date=dd.getText();
+					
+					if(date.equals("18"))
+					{
+						dd.click();
+					}
+					
+				}
+				
+				
+				
+			}
+			else
+			{
+				d.findElement(By.xpath("//div[@class='uitk-cal-controls']/div[2]")).click();
+			}
+		}
+	
+	}
+
+}

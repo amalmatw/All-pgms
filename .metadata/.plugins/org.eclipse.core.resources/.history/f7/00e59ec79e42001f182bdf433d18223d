@@ -1,0 +1,41 @@
+package test01;
+
+import java.io.File;
+import java.io.IOException;
+
+import org.junit.Before;
+import org.junit.Test;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.io.FileHandler;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class Screenshottest {
+	
+	WebDriver d;
+	
+   @Before
+   public void setup()
+   {
+	   WebDriverManager.chromedriver().setup();
+	   ChromeOptions c=new ChromeOptions();
+	   c.addArguments("--remote-allow-origins=*");
+	   d=new ChromeDriver(c);
+   }
+   
+   @Test
+   public void testing() throws Exception
+   {
+	   d.get("https://www.google.com");
+	   
+	   File s=((TakesScreenshot)d).getScreenshotAs(OutputType.FILE);
+	   
+	//   FileHandler.copy(s, new File("C:\\automation\\sshot.png"));
+	   
+	   FileHandler.copy(s,new File("./Sfolder/a123.png"));
+   }
+}

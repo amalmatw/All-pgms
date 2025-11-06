@@ -1,0 +1,78 @@
+package page;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+
+public class Familypage {
+
+	WebDriver d;
+	By fmlypage=By.xpath("//div[@class='sidebar_sidebarMenuTop__VGH7q']/nav/li[4]");
+	By addbutton=By.xpath("//div[@class='ant-space css-17gxuku ant-space-horizontal ant-space-align-center cursor-pointer']");
+	By name=By.id("memberName");
+	By genderfield=By.xpath("//div[@class='ant-select appSelect_customSelect__vZuyq  undefined css-17gxuku ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search']");
+	By genderselect=By.xpath("//div[@class='rc-virtual-list-holder-inner']/div[1]");
+	By relatedto=By.xpath("//div[@class='ant-select selectMember_customSelect__BLn3p undefined css-17gxuku ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search']/div[1]");
+	By relatedname=By.xpath("/html/body/div[2]/div/div[2]/div/div[2]/div[1]/div[3]/div[3]/div/div[3]/div[2]/div/div[2]/div/div/div/div[2]/div/div/div[2]/div");
+	By relationtype=By.xpath("/html/body/div[2]/div/div[2]/div/div[2]/div[1]/div[3]/div[4]/div/div[3]/div/div/span[2]");
+	By relationtypeselect=By.xpath("/html/body/div[2]/div/div[2]/div/div[2]/div[1]/div[3]/div[4]/div/div[3]/div/div[2]/div/div[2]/div/div/div/div[3]/div");
+	By crelation=By.xpath("/html/body/div[2]/div/div[2]/div/div[2]/div[1]/div[3]/div[5]/div/div[3]/div/div[1]/span[2]");
+	By crelationselect=By.xpath("/html/body/div[2]/div/div[2]/div/div[2]/div[1]/div[3]/div[5]/div/div[3]/div/div[2]/div/div[2]/div/div/div/div[2]/div");
+	By dobpick=By.xpath("//*[@id=\"dob\"]");
+	By dobyear=By.xpath("/html/body/div[3]/div/div/div/div/div/div[1]/div/button[2]");
+	By yearcal=By.xpath("//div[@class='ant-picker-year-panel']/div[2]/table/tbody/tr/td");
+	By prevyrbutton=By.xpath("/html/body/div[3]/div/div/div/div/div/div[1]/button[1]/span");
+	
+	
+	public Familypage(WebDriver d)
+	{
+		this.d=d;
+	}
+	
+	public void familypageload() throws Exception
+	{
+		Thread.sleep(8000);
+		d.findElement(fmlypage).click();
+	}
+	
+	public void addfamilymember() throws Exception
+	{
+		d.findElement(addbutton).click();
+		d.findElement(name).sendKeys("Jose");
+		d.findElement(genderfield).click();
+		d.findElement(genderselect).click();
+		d.findElement(relatedto).click();
+		Thread.sleep(5000); 
+		d.findElement(relatedname).click();
+		d.findElement(relationtype).click();
+		d.findElement(relationtypeselect).click();
+		d.findElement(crelation).click();
+		d.findElement(crelationselect).click();
+		d.findElement(dobpick).click();
+
+		d.findElement(dobyear).click();
+//		
+//		while(true)
+//		{
+//		
+//		    String expyear = "1868";
+//			List<WebElement> yr=d.findElements(yearcal);
+//			
+//			for(WebElement y:yr )
+//			{
+//			String act=y.getText();
+//			
+//			if(!act.equalsIgnoreCase(expyear))
+//			{
+//				d.findElement(prevyrbutton).click();
+//			}
+//			else
+//			{
+//				y.click();
+//			}
+//			
+//		}}
+}
+}

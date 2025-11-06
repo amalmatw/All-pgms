@@ -1,0 +1,18 @@
+package ref;
+
+public class Pgmstring {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		String a="Hi";
+		String b="Hello";
+		String c="How are you?";
+		
+		//concatenate
+		
+		System.out.println(a+b);
+		System.out.println(a.concat(c));
+	}
+
+}

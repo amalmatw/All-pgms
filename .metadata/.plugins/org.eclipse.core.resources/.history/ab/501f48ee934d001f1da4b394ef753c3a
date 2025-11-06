@@ -1,0 +1,60 @@
+package page;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.testng.Assert;
+
+public class Loginpage {
+	
+	WebDriver d;
+	By log=By.xpath("//*[@id='__next']/main/div/div//img[2]");
+	By idfield=By.id("loginId");
+	By firstnextbutton= By.xpath("//button[@type='button']");
+	By password=By.name("password");
+	By loginbutton =By.xpath("//button[@type='button']");
+	public Loginpage(WebDriver d)
+	{
+		this.d=d;
+	}
+	
+	public void logoverification() throws Exception
+	{
+		Thread.sleep(6000);
+		boolean act=d.findElement(log).isDisplayed();
+		Assert.assertEquals(act, true);
+	}
+	
+	public void splashscreen()
+	{
+		String exp="https://staging.danti.techfriar.xyz/splash";
+		d.getCurrentUrl();
+		//System.out.println(d.getCurrentUrl());
+		Assert.assertEquals(d.getCurrentUrl(), exp);
+	}
+	
+	public void loginflow(String id,String pass, int count) throws Exception
+	{
+		d.findElement(idfield).clear();
+		d.findElement(idfield).sendKeys(id);
+		d.findElement(firstnextbutton).click();
+		Thread.sleep(6000);
+		
+//		for(int i=1; i<count ; i++)
+//		{
+//		if(d.getPageSource().contains("Login ID"))
+//		{
+//			continue;
+//		}
+//		else
+//		{
+			
+		d.findElement(password).clear();
+		d.findElement(password).sendKeys(pass);
+		d.findElement(loginbutton).click();
+		}
+//		}
+	}
+	
+	
+
+}
